@@ -33,6 +33,7 @@ class StripePlMailchimpSync extends WireData implements Module, ConfigurableModu
 	  'title'       => 'StripePaymentLinks Mailchimp Sync',
 	  'version'     => '0.2.1',
 	  'summary'     => 'Sync purchases from StripePaymentLinks to Mailchimp',
+	  'href'        => 'https://github.com/frameless-at/StripePlMailchimpSync',
 	  'author'      => 'frameless Media',
 	  'autoload'    => true,
 	  'singular'    => true,
