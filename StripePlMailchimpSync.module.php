@@ -466,11 +466,7 @@ class StripePlMailchimpSync extends WireData implements Module, ConfigurableModu
    * @return array{first:string,last:string}
    */
   protected function splitFullNameSmart(string $full): array {
-	$full = trim(preg_replace('~\s+~u', ' ', $full));
-	if($full === '') return ['first' => '', 'last' => ''];
-	$parts = preg_split('~\s+~u', $full) ?: [];
-	if(count($parts) === 1) return ['first' => $parts[0], 'last' => ''];
-	$last  = array_pop($parts);
-	return ['first' => implode(' ', $parts), 'last' => $last];
+	// Delegate to the single source of truth on the SPL core (hookable there).
+	return $this->wire('modules')->get('StripePaymentLinks')->splitFullNameSmart($full);
   }
 }
