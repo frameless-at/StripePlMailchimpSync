@@ -3,11 +3,13 @@
 **Minimal add-on module for ProcessWire + StripePaymentLinks**  
 Synchronizes purchases to Mailchimp automatically.
 
-Version: 0.2.0
+Version: 0.3.0
 
 ## Features
 
-- Syncs customer data (email, first name, last name) to Mailchimp
+- Syncs customer data (email, FNAME, LNAME) to Mailchimp — first/last name are derived from
+  the user's `title` by StripePaymentLinks' hookable `splitFullNameSmart()`, so the split is
+  identical everywhere (single source of truth)
 - Adds product titles (from Stripe line items or purchase_lines)
 - Hooks into repeater field `spl_purchases` (created by StripePaymentLinks)
 - Configurable in ProcessWire module settings:
@@ -52,6 +54,9 @@ Version: 0.2.0
 
 ## Changelog
 
+- 0.3.0 — FNAME/LNAME are now derived by the StripePaymentLinks core's hookable
+  `splitFullNameSmart()` instead of a local split, so the first/last-name heuristic is
+  identical across the module family (single source of truth).
 - 0.2.0 — Added "Manual sync" option to perform one-time/ad-hoc synchronization of existing purchases from ProcessWire to Mailchimp; improved README and logging.
 
 ## Author
