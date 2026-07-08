@@ -31,7 +31,7 @@ class StripePlMailchimpSync extends WireData implements Module, ConfigurableModu
   public static function getModuleInfo(): array {
 	return [
 	  'title'       => 'StripePaymentLinks Mailchimp Sync',
-	  'version'     => '0.2.1',
+	  'version'     => '0.3.0',
 	  'summary'     => 'Sync purchases from StripePaymentLinks to Mailchimp',
 	  'href'        => 'https://github.com/frameless-at/StripePlMailchimpSync',
 	  'author'      => 'frameless Media',
